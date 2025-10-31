@@ -1,0 +1,119 @@
+.app {
+  color: #fff;
+  text-shadow: 1px 1px 3px #000;
+  box-sizing: border-box;
+  background-image: url("background.f0de9f27.jpg");
+  background-position: center;
+  background-size: cover;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 100vw;
+  height: 100vh;
+  font-family: Arial, Helvetica, sans-serif;
+  display: flex;
+}
+
+.header {
+  text-align: center;
+  background-color: #00000080;
+  width: 100%;
+  padding: 10px 0;
+  font-size: 1.8rem;
+}
+
+.footer {
+  opacity: .8;
+  text-align: center;
+  background-color: #00000080;
+  width: 100%;
+  padding: 5px 0;
+  font-size: .8rem;
+}
+
+.main-layout {
+  flex: 1;
+  margin-top: 20px;
+  display: flex;
+}
+
+.sidebar {
+  background-color: #0009;
+  border-radius: 5px;
+  flex-direction: column;
+  gap: 5px;
+  width: 220px;
+  padding: 10px;
+  display: flex;
+}
+
+.sidebar button {
+  cursor: pointer;
+  text-align: left;
+  color: #fff;
+  background-color: #fff3;
+  border: none;
+  border-radius: 3px;
+  padding: 8px;
+  font-weight: bold;
+}
+
+.sidebar button:hover {
+  background-color: #fff6;
+}
+
+.sidebar div button {
+  margin-left: 15px;
+  font-weight: normal;
+}
+
+.main-content {
+  background-color: #0006;
+  border-radius: 5px;
+  flex: 1;
+  padding: 20px;
+  overflow-y: auto;
+}
+
+table th, table td {
+  text-align: left;
+  border: 1px solid #fff;
+  padding: 8px;
+}
+
+input {
+  border: 1px solid #ccc;
+  border-radius: 3px;
+  width: 200px;
+  margin: 5px 0;
+  padding: 6px;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  border-radius: 3px;
+  margin-top: 5px;
+  padding: 8px 12px;
+  font-weight: bold;
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+table th, table td {
+  color: #fff;
+  background-color: #001f2f;
+  border: 1px solid #ddd;
+  padding: 8px;
+}
+
+table tr:nth-child(2n) {
+  background-color: #002b40;
+}
+
+table tr:hover {
+  background-color: #003a50;
+}
+/*# sourceMappingURL=public.d91c94e1.css.map */
